@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ATM DIVIDING</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js"></script>
+</head>
+<body>
+    <div class="container">
+        <h1>ATM DIVIDING</h1>
+        <p class="description">
+            هذا المشروع يقوم بتقسيم المبلغ المدخل إلى فئات العملات الورقية (200 ، 100 ، 50)
+        </p>
+        
+        <div class="input-group">
+            <label for="amount">المبلغ المطلوب تقسيمه :</label>
+            <input type="number" id="amount" value="350" min="50" step="50">
+        </div>
+        
+        <button onclick="calculate()">تقسيم المبلغ</button>
+        
+        <div class="result" id="result">
+            <h2>نتيجة التقسيم</h2>
+            <div class="currency">
+                <div class="currency-item">
+                    <div class="currency-value" id="twoHundred">0</div>
+                    <div class="currency-label">ورقة من فئة 200</div>
+                </div>
+                <div class="currency-item">
+                    <div class="currency-value" id="oneHundred">0</div>
+                    <div class="currency-label">ورقة من فئة 100 </div>
+                </div>
+                   <div class="currency-item">
+                    <div class="currency-value" id="fifty">0</div>
+                    <div class="currency-label">ورقة من فئة 50</div>
+                </div>
+            </div>
+            <div class="total" id="total">المبلغ الإجمالي: 0 </div>
+        </div>
+    </div>
+</body>
+</html>
